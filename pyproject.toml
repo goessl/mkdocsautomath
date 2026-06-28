@@ -19,4 +19,4 @@ Homepage = "https://github.com/goessl/mkdocsautomath"
 Repository = "https://github.com/goessl/mkdocsautomath.git"
 
 [project.entry-points."mkdocs.plugins"]
-automath = "automath:AutoMathPlugin"
+automath = "mkdocsautomath:AutoMathPlugin"
