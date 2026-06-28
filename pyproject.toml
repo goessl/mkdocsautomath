@@ -4,14 +4,17 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mkdocsautomath"
-version = "0.9"
-description = "Automatically sets up math in MkDocs."
+version = "1.0"
+description = "Automatically sets up math in Material for MkDocs."
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
 license-files = ["LICEN[CS]E*"]
 authors = [
   {name="Sebastian Gössl", email="goessl@student.tugraz.at"}
+]
+dependencies = [
+  "mkdocs-material"
 ]
 
 [project.urls]
